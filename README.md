@@ -22,6 +22,16 @@
 
 التقنيات المذكورة في وصف المستودع ومواضيعه: PHP وLaravel وMySQL/SQLite وTailwind CSS وVite وPWA. هذه التقنيات تخصّ المنصة المنشورة؛ لا يمكن التحقق منها من كود داخل هذا المستودع لأنه لا يحتوي كوداً.
 
+## الإبلاغ عن خطأ في المحتوى
+
+إذا وجدت خطأً في سؤال أو شرح أو بطاقة مراجعة، فالمرجع النهائي هو المنهاج والامتحانات الرسمية الصادرة عن وزارة التربية السورية، لا إجابة المنصة. للإبلاغ عن الخطأ تواصل عبر صفحة المؤسس: https://mohammad.code-elta6ur.com/ — واذكر المادة والدرس ونصّ السؤال حتى يمكن التحقق منه وتصحيحه. إجابات الذكاء الاصطناعي أداة مساندة للدراسة، وقد تخطئ؛ تحقّق منها دائماً مقابل الكتاب الرسمي قبل اعتمادها.
+
+## منظومة Code Elta6ur
+
+- المؤسس محمد أبو خشريف: https://mohammad.code-elta6ur.com/
+- المنصة التعليمية: https://code-elta6ur.com/
+- وكالة Code Elta6ur: https://code-elta6ur.net/
+
 ## التشغيل
 
 لا يوجد كود لتشغيله من هذا المستودع. لاستخدام المنصة ادخل الرابط الحي أعلاه.
@@ -34,3 +44,7 @@
 
 محمد أبو خشريف (Mohammad Abu Kashreef) — مؤسس Code Elta6ur.
 الموقع الشخصي: https://mohammad.code-elta6ur.com/
+
+## English summary
+
+Code Elta6ur Baccalaureate is an Arabic study platform for Syrian secondary-school (baccalaureate) students in both the scientific and literary branches, founded by Mohammad Abu Kashreef. This repository is documentation only and contains no runnable platform code. Live platform: https://baccalaureate.code-elta6ur.sy/
