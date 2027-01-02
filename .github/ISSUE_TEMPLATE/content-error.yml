@@ -1,0 +1,52 @@
+name: الإبلاغ عن خطأ في المحتوى
+description: الإبلاغ عن خطأ في سؤال أو شرح أو بطاقة مراجعة على منصة البكالوريا السورية
+title: "[خطأ محتوى] "
+labels: ["content-error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        شكراً لملاحظتك. المرجع النهائي دائماً هو المنهاج والامتحانات الرسمية الصادرة عن وزارة التربية السورية، وإجابات الذكاء الاصطناعي على المنصة أداة مساندة للدراسة وقد تخطئ.
+        املأ الحقول التالية بدقة حتى يمكن التحقق من الخطأ وتصحيحه.
+  - type: dropdown
+    id: branch
+    attributes:
+      label: الفرع الدراسي
+      options:
+        - العلمي
+        - الأدبي
+    validations:
+      required: true
+  - type: input
+    id: subject
+    attributes:
+      label: المادة
+      placeholder: "مثال: الرياضيات"
+    validations:
+      required: true
+  - type: input
+    id: lesson
+    attributes:
+      label: الدرس أو الوحدة
+      placeholder: "مثال: الوحدة الثانية — النهايات"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: نصّ السؤال أو الشرح كما يظهر على المنصة
+      description: انسخ النصّ حرفياً، أو ضع رابط الصفحة إن وجد.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: ما الصواب برأيك؟ وما مرجعك؟
+      description: اذكر رقم الصفحة في الكتاب الرسمي أو دورة الامتحان الوزاري إن أمكن.
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: رابط الصفحة على المنصة (اختياري)
+      placeholder: https://baccalaureate.code-elta6ur.sy/
